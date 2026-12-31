@@ -1,0 +1,6 @@
+# Third-party notices
+
+- [AlphaGRPO](https://github.com/huangrh99/AlphaGRPO) provides training infrastructure and reward integrations under the [Apache License 2.0](LICENSE). T2I-OPSD adapts the training loop, launcher, model loading and scoring utilities.
+- [BAGEL](https://github.com/ByteDance-Seed/Bagel) provides the model, tokenizer, image processing and inference code in [Bagel/](Bagel/). The inference helper supports conditional velocity queries at shared states. See [Bagel/LICENSE](Bagel/LICENSE) and individual file headers for attribution.
+- [DiT](https://github.com/facebookresearch/DiT/blob/main/LICENSE.txt) is the source of the embedding module [modeling_utils.py](https://github.com/huangrh99/AlphaGRPO/blob/main/Bagel/modeling/bagel/modeling_utils.py), copyright 2022 Facebook, Inc. and its affiliates, modified by ByteDance Ltd. and/or its affiliates in 2025. [prepare.py](scripts/prepare.py) installs this module separately under [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/).
+- [BAGEL-7B-MoT](https://huggingface.co/ByteDance-Seed/BAGEL-7B-MoT), [AlphaGRPO-SRR](https://huggingface.co/huangrh9/AlphaGRPO-srr), [AlphaGRPO prompts](https://github.com/huangrh99/AlphaGRPO/tree/main/alpha_grpo/dataset/alphagrpo20k) and [ImageReward](https://huggingface.co/zai-org/ImageReward) retain their respective terms.

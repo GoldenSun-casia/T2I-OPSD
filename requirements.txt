@@ -1,0 +1,27 @@
+torch==2.8.0
+torchvision==0.23.0
+transformers==4.57.1
+accelerate==1.11.0
+peft==0.17.0
+huggingface-hub==0.36.2
+safetensors
+numpy
+Pillow
+einops
+opencv-python-headless
+sentencepiece
+protobuf
+tqdm
+packaging
+ninja
+psutil
+wheel
+setuptools<81
+
+# ImageReward
+openai-clip==1.0.1
+image-reward==1.5
+diffusers==0.35.2
+datasets==3.6.0
+timm==0.6.13
+fairscale==0.4.13

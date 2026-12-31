@@ -1,0 +1,42 @@
+# Local environment and credentials
+.env
+.env.*
+.venv/
+venv/
+*.key
+*.pem
+__pycache__/
+*.py[cod]
+*.egg-info/
+*.so
+.pytest_cache/
+.ipynb_checkpoints/
+.vscode/
+.idea/
+.DS_Store
+
+# Private material and generated output
+*.pdf
+*.zip
+*.tar.gz
+*.jsonl
+*.csv
+*.log
+*.pt
+*.pth
+*.safetensors
+*.bin
+*.ckpt
+*.wandb
+checkpoints/
+bert-base-uncased/
+alpha_grpo/dataset/
+datasets/
+logs/
+outputs/
+runs/
+wandb/
+.cache/
+
+# Installed by scripts/prepare.py
+/Bagel/modeling/bagel/modeling_utils.py
